@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hasnain - Smart Result & Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo">MH <span>Hasnain Academy</span></div>
+  <div class="top-name">Student: Muhammad Hasnain</div>
+</div>
+
+<div class="container">
+  <h1 class="main-title">Welcome, Muhammad Hasnain 👋</h1>
+  <p class="subtitle">Apne marks dalo, result banao aur AI Assistant se baat karo.</p>
+
+  <!-- RESULT CARD -->
+  <div class="box result-card">
+    <h2>📊 My Result Card</h2>
+    <p class="small">Total Marks: 500 | Har Subject: 100</p>
+
+    <div class="form-grid">
+      <div>
+        <label>Your Full Name</label>
+        <input type="text" id="fullName" value="Muhammad Hasnain">
+      </div>
+      <div>
+        <label>Roll No</label>
+        <input type="text" id="rollNo" placeholder="e.g. 12">
+      </div>
+    </div>
+
+    <div class="form-grid">
+      <div><label>English</label><input type="number" id="sub1" placeholder="0 - 100"></div>
+      <div><label>Urdu</label><input type="number" id="sub2" placeholder="0 - 100"></div>
+      <div><label>Math</label><input type="number" id="sub3" placeholder="0 - 100"></div>
+      <div><label>Science</label><input type="number" id="sub4" placeholder="0 - 100"></div>
+      <div><label>Computer</label><input type="number" id="sub5" placeholder="0 - 100"></div>
+      <div><label>Islamiat</label><input type="number" id="sub6" placeholder="0 - 100"></div>
+       <div><label>P.S.T</label><input type="number" id="sub6" placeholder="0 - 100"></div>
+    </div>
+    <p class="note">Note: Maine 7 subjects rakhe hain taake us wali site se alag lage. Total 700 ka hoga.</p>
+
+    <button id="checkBtn">Show My Result</button>
+    <button id="resetBtn">Reset All</button>
+
+    <div class="output">
+      <div><span>Name</span><b id="oName">-</b></div>
+      <div><span>Obtained</span><b id="oTotal">0 / 700</b></div>
+      <div><span>Percentage</span><b id="oPer">0%</b></div>
+      <div><span>Grade</span><b id="oGrade">-</b></div>
+      <div><span>Remarks</span><b id="oRemark">-</b></div>
+    </div>
+  </div>
+
+  <div class="box chat-card">
+    <div class="chat-head">
+      <div class="avatar">H</div>
+      <div>
+        <b>Muhammad Hasnain Assistant</b>
+        <p>Online • Replies instantly</p>
+      </div>
+      <span class="dot"></span>
+    </div>
+
+    <div id="chatArea" class="chat-area">
+      <div class="bubble left">Salam Muhammad Hasnain! Main tumhara AI Assistant hoon. Mujh se pucho "mera grade kya hai?" ya "mein pass hoon?"</div>
+    </div>
+
+    <div class="suggestions">
+      <button class="sug">Salam</button>
+      <button class="sug">Mera grade kya hai?</button>
+      <button class="sug">Mein pass hoon?</button>
+      <button class="sug">Topper kaise bano?</button>
+    </div>
+
+    <div class="send-row">
+      <input type="text" id="msgInput" placeholder="Message likho...">
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+</div>
+
+<p class="footer">© 2027 Created by Muhammad Hasnain | HTML • CSS • JavaScript</p>
+
+<script src="app.js"></script>
+</body>
+</html>
